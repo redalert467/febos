@@ -93,7 +93,7 @@ class Device(BaseModel):
 
 class Input(BaseModel):
     category: str
-    clientName: str
+    clientName: Optional[str] = None
     code: str
     codeName: str
     dataOffset: int
